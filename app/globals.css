@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-stone-50 text-stone-800 antialiased;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  @apply bg-sky-200 text-stone-900;
+}
